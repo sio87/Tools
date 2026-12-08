@@ -10,7 +10,7 @@ A personal collection of scripts and custom CLI tools for learning, experimentin
 
 | Tool | Folder | Category | Focus Areas |
 | :--- | :--- | :--- | :--- |
-| **NGL CLI** | `ngl/` | Terminal based program | Red-and-green ANSI color styling, Unicode box-drawing layouts, and `SUCCESS` / `ERROR` readouts |
+| **NGL CLI** | `ngl/` | Terminal based program | A script that can Automatically sends confession to the provided username. *Only use the usernames you own or Authorized* |
 
 ---
 
@@ -18,7 +18,7 @@ A personal collection of scripts and custom CLI tools for learning, experimentin
 
 ```text
 Tools/
-├── ngl/                # Aesthetic red-and-green ANSI terminal UI & HTTP CLI demo
+├── ngl/
     └── README.md
 ├── README.md
 ```
