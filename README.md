@@ -1,4 +1,4 @@
-# Cybersecurity Learning Tools
+# Sio Menu Tools
 
 A personal collection of scripts and custom CLI tools for learning, experimenting with terminal UI styling, and building command-line utilities. Each folder contains its own `README.md` with setup and usage instructions.
 
