@@ -1,3 +1,4 @@
+
 import os
 import time
 import uuid
@@ -18,11 +19,11 @@ RESET = "\033[0m"
 class ngl_bomber:
     print(f"{BOLD}{RED}╔{'═' * 82}╗{RESET}")
     print(f"{BOLD}{RED}║{RESET}{' ' * 82}{BOLD}{RED}║{RESET}")
-    print(f"{BOLD}{RED}║                   _   _  ____ _         ____   ___  __  __ ____  _____ ____      ║{RESET}")
-    print(f"{BOLD}{RED}║                  | \\ | |/ ___| |        | __ ) / _ \\|  \\/  | __ )| ____|  _ \\     ║{RESET}")
-    print(f"{BOLD}{RED}║                  |  \\| | |  _| |        |  _ \\| | | | |\\/| |  _ \\|  _| | |_) |    ║{RESET}")
-    print(f"{BOLD}{RED}║                  | |\\  | |_| | |___     | |_) | |_| | |  | | |_) | |___|  _ <     ║{RESET}")
-    print(f"{BOLD}{RED}║                  |_| \\_|\\____|_____|    |____/ \\___/|_|  |_|____/|_____|_| \\_\\     ║{RESET}")
+    print(f"{BOLD}{RED}║                _   _  ____ _         ____   ___  __  __ ____  _____ ____            ║{RESET}")
+    print(f"{BOLD}{RED}║               | \\ | |/ ___| |        | __ ) / _ \\|  \\/  | __ )| ____|  _ \\      ║{RESET}")
+    print(f"{BOLD}{RED}║               |  \\| | |  _| |        |  _ \\| | | | |\\/| |  _ \\|  _| | |_) |     ║{RESET}")
+    print(f"{BOLD}{RED}║               | |\\  | |_| | |___     | |_) | |_| | |  | | |_) | |___|  _ <         ║{RESET}")
+    print(f"{BOLD}{RED}║               |_| \\_|\\____|_____|    |____/ \\___/|_|  |_|____/|_____|_| \\_\\    ║{RESET}")
     print(f"{BOLD}{RED}║{RESET}{' ' * 82}{BOLD}{RED}║{RESET}")
     print(f"{BOLD}{RED}║{' ' * 30}{BOLD}{GREEN}[  B Y   S I O 87  ]{' ' * 32}{BOLD}{RED}║{RESET}")
     print(f"{BOLD}{RED}╚{'═' * 82}╝{RESET}\n")
