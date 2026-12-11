@@ -11,6 +11,8 @@ A personal collection of scripts and custom CLI tools for learning, experimentin
 | Tool | Folder | Category | Focus Areas |
 | :--- | :--- | :--- | :--- |
 | **NGL CLI** | `ngl/` | Terminal based program | A script that can Automatically sends confession to the provided username. *Only use the usernames you own or Authorized* |
+| **PORT SCANNER** | `scanner/` | Terminal based program | A script that can scans ports to the IP address you've provided *Only use the usernames you own or Authorized* |
+
 
 ---
 
