@@ -2,8 +2,7 @@
 
 A red-and-green Python CLI built purely for the edgy terminal aesthetic. Features a custom framed ASCII banner, Unicode box-drawing layouts, and clean `SUCCESS` / `ERROR` status readouts.
 
-> **Note:** Built for the visual flex and harmless prank vibes—just an aesthetic CLI script, not meant to actually spam or bother anyone.
-
+> ⚠️ **Educational use only.** Only scan systems you own or have **explicit written permission** to test. Unauthorized port scanning may violate computer misuse laws in your country (for example, the Philippines' Cybercrime Prevention Act, the US CFAA, or the UK Computer Misuse Act) and your ISP's terms of service. The author takes no responsibility for misuse.
 ---
 
 ## Features
